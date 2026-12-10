@@ -1,9 +1,7 @@
-public class 1-TwoSum {
-    
-}
+
 import java.util.HashMap;
 
-class Solution {
+class _1_TwoSum {
     public int[] twoSum(int[] nums, int target) {
         HashMap<Integer, Integer> map = new HashMap<>();
 
