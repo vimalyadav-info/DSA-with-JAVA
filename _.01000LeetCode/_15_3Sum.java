@@ -1,3 +1,5 @@
+import java.util.*;
+
 class _15_3Sum {
     public List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>>ans= new ArrayList<>();
